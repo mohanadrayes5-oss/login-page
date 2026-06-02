@@ -1,0 +1,58 @@
+/* LoginButton.css */
+
+.login-btn-container {
+  width: 100%;
+}
+
+.login-submit-btn {
+  width: 100%;
+  background-color: #4f46e5; /* indigo-600 */
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 10px 15px -3px rgba(79, 70, 229, 0.2), 0 4px 6px -2px rgba(79, 70, 229, 0.1); /* shadow-lg shadow-indigo-200 */
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.login-submit-btn:hover:not(:disabled) {
+  background-color: #4338ca; /* indigo-700 */
+  box-shadow: 0 12px 20px -3px rgba(67, 56, 202, 0.3), 0 6px 8px -2px rgba(67, 56, 202, 0.15);
+  transform: translateY(-0.5px);
+}
+
+.login-submit-btn:active:not(:disabled) {
+  transform: scale(0.98); /* active:scale-[0.98] */
+}
+
+.login-submit-btn:disabled {
+  background-color: #cbd5e1; /* slate-300 */
+  color: #94a3b8; /* slate-400 */
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.spinner-icon {
+  animation: spin 1s linear infinite;
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2px solid currentColor;
+  border-top-color: transparent;
+  border-radius: 50%;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

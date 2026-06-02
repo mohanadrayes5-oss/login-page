@@ -1,0 +1,176 @@
+/* AuthLayout.css */
+
+/* Overall Page Layout */
+.auth-layout-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #F8FAFC;
+  padding: 1.5rem;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Card Wrapper with 1024px maximum width, similar to the Design's layout */
+.auth-card-wrapper {
+  display: flex;
+  width: 100%;
+  max-width: 1024px;
+  min-height: 680px;
+  background-color: #ffffff;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.08), 0 0 1px rgba(0, 0, 0, 0.1);
+}
+
+/* Response for Small Screen Layout adjustments */
+@media (max-width: 768px) {
+  .auth-card-wrapper {
+    flex-direction: column;
+    min-height: auto;
+  }
+}
+
+/* Sidebar Gradient styling with indigo colors */
+.sidebar-gradient-panel {
+  width: 400px;
+  background: linear-gradient(135deg, #4f46e5 0%, #3730a3 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 3rem;
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .sidebar-gradient-panel {
+    width: 100%;
+    padding: 2.5rem 1.5rem;
+    gap: 1.5rem;
+  }
+}
+
+/* Geometric Pattern overlaid on the Sidebar */
+.geometric-pattern {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(#6366f1 0.5px, transparent 0.5px), radial-gradient(#6366f1 0.5px, #f8fafc 0.5px);
+  background-size: 20px 20px;
+  background-position: 0 0, 10px 10px;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+.sidebar-content {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  gap: 2rem;
+}
+
+/* Logo Box styling */
+.logo-box {
+  width: 3rem;
+  height: 3rem;
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.circular-logo-inner {
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 4px solid #4f46e5;
+  border-radius: 50%;
+}
+
+.sidebar-text-group {
+  margin-top: 1.5rem;
+}
+
+.sidebar-main-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 1rem;
+}
+
+.sidebar-subtitle {
+  color: #e0e7ff;
+  font-size: 1.125rem;
+  line-height: 1.625;
+  opacity: 0.9;
+}
+
+.sidebar-footer {
+  font-size: 0.875rem;
+  opacity: 0.7;
+  font-weight: 300;
+}
+
+/* Content Panel styling */
+.form-page-container {
+  flex-grow: 1;
+  background-color: #f8fafc; /* slate-50 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+}
+
+@media (max-width: 480px) {
+  .form-page-container {
+    padding: 2rem 1rem;
+  }
+}
+
+.form-content-inner {
+  width: 100%;
+  max-width: 400px;
+}
+
+.form-header-box {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.form-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #1e293b; /* slate-800 */
+}
+
+.form-subtitle {
+  color: #64748b; /* slate-500 */
+  margin-top: 0.5rem;
+  font-size: 1rem;
+}
+
+.form-footer-support {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.support-text {
+  font-size: 0.875rem;
+  color: #94a3b8; /* slate-400 */
+}
+
+.support-link {
+  color: #6366f1; /* indigo-500 */
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.support-link:hover {
+  color: #4f46e5; /* indigo-600 */
+}

@@ -1,0 +1,6 @@
+{
+  "name": "VaultGuard Login Page",
+  "description": "A high-end, responsive and secure glassmorphic fintech login page in dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

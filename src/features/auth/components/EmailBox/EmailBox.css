@@ -1,0 +1,59 @@
+/* EmailBox.css */
+
+.email-box-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.email-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155; /* slate-700 */
+  text-align: right;
+  letter-spacing: normal;
+}
+
+.email-input-wrapper {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0; /* slate-200 */
+  border-radius: 8px;
+  height: 52px;
+  padding: 0 16px;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.email-input-wrapper.focused {
+  border-color: #6366f1; /* indigo-500 */
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15); /* focus:ring-2 focus:ring-indigo-500/20 */
+}
+
+.email-input {
+  background: transparent;
+  border: none;
+  outline: none;
+  width: 100%;
+  color: #1e293b; /* slate-800 */
+  font-size: 15px;
+  padding: 0;
+  text-align: left;
+  direction: ltr;
+}
+
+.email-input::placeholder {
+  color: #94a3b8; /* slate-400 */
+}
+
+.email-icon {
+  color: #64748b; /* slate-500 */
+  margin-left: 12px;
+  flex-shrink: 0;
+  transition: color 0.2s ease;
+}
+
+.email-input-wrapper.focused .email-icon {
+  color: #6366f1; /* indigo-500 */
+}
